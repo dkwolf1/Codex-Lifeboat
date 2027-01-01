@@ -28,7 +28,7 @@ classifiers = [
   "Topic :: System :: Recovery Tools",
 ]
 dependencies = [
-  "zstandard==0.25.0",
+  "zstandard==0.26.0",
 ]
 
 [project.gui-scripts]
